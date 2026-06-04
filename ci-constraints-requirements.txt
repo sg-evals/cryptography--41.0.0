@@ -142,7 +142,7 @@ ruff==0.0.270
     # via cryptography (pyproject.toml)
 six==1.16.0
     # via bleach
-snowballstemmer==2.2.0
+snowballstemmer==3.1.1
     # via sphinx
 sphinx==6.2.1
     # via
