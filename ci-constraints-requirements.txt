@@ -52,7 +52,7 @@ importlib-metadata==6.6.0
     # via
     #   keyring
     #   twine
-iniconfig==2.0.0
+iniconfig==2.1.0
     # via pytest
 jaraco-classes==3.2.3
     # via keyring
