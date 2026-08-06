@@ -68,7 +68,7 @@ jobs:
         with:
           python-version: ${{ matrix.PYTHON.VERSION }}
       - name: Setup rust
-        uses: dtolnay/rust-toolchain@52e69531e6f69a396bc9d1226284493a5db969ff
+        uses: dtolnay/rust-toolchain@6c977a6ca4077a0ceb28ffbe03f59d46e9ac8772
         with:
           toolchain: ${{ matrix.PYTHON.RUST }}
           components: rustfmt,clippy
